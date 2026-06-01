@@ -1,0 +1,41 @@
+name: ai_translator
+description: "AI Translator Flutter App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  get: ^4.7.2
+  http: ^1.2.2
+  camera: ^0.12.0+1
+  file_picker: ^11.0.2
+  flutter_tts: any
+  google_mlkit_text_recognition: ^0.15.1
+  image_picker: any
+  path_provider: any
+  share_plus: ^10.1.4
+  syncfusion_flutter_pdf: any
+  speech_to_text: ^7.3.0
+  docx_to_text: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # ASSETS SECTION - YEH ADD KARO
+  assets:
+    - assets/
+    - assets/translate.png
+    - assets/camera_translate.png
+    - assets/camera.png
